@@ -1,7 +1,7 @@
 ---
 name: "HomeConnect2MQTT"
 description: "View and control HomeConnect appliances over the local network."
-version: "v0.4.12"
+version: "v0.4.14"
 slug: "hcpy"
 image: ghcr.io/yuri1313/hcpy
 init: false
